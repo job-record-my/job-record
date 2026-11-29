@@ -539,7 +539,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p6Row25=p6CIQ.querySelector('.ciq1125');
   if(!p6Row25){p6Row25=document.createElement('div');p6Row25.className='row ciq1125';p6CIQ.insertBefore(p6Row25,p6CIQ.querySelector('.period-nov3-sum'))}
   p6Row25.innerHTML='<span>25/11</span><span>'+(p6CIQ25Jobs[n]||0)+'</span><span>RM'+p6CIQ25[k]+'</span><span>'+(p6CIQ25Paid.includes(n)?'✅':'—')+'</span>';
-  const p6CIQ26=[70,120,0,0,0,0,0,50,0,0,340,0,50,0,0,0,50,570,0,0,0,0,0,0,0,0,0,0,0,60,0,0,0,90,0,0,160,0,0,0,190,50,0,0,0,50,0],p6CIQ26Paid=[],p6CIQ26Jobs={"KUAT":1,"ROTI":0,"MICHAEL":14,"QTX":4,"PARTY GIRLS":5};
+  const p6CIQ26=[70,120,0,0,0,0,0,50,0,0,340,0,50,0,0,0,50,570,0,0,0,0,0,0,0,0,0,0,0,60,0,0,0,90,0,0,160,0,0,0,190,50,0,0,0,50,0],p6CIQ26Paid=[],p6CIQ26Jobs={"KUAT":1,"ROTI":1,"MICHAEL":14,"QTX":4,"PARTY GIRLS":5};
   let p6Row26=p6CIQ.querySelector('.ciq1126');
   if(!p6Row26){p6Row26=document.createElement('div');p6Row26.className='row ciq1126';p6CIQ.insertBefore(p6Row26,p6CIQ.querySelector('.period-nov3-sum'))}
   p6Row26.innerHTML='<span>26/11</span><span>'+(p6CIQ26Jobs[n]||0)+'</span><span>RM'+p6CIQ26[k]+'</span><span>'+(p6CIQ26Paid.includes(n)?'✅':'—')+'</span>';
@@ -547,7 +547,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p6Row27=p6CIQ.querySelector('.ciq1127');
   if(!p6Row27){p6Row27=document.createElement('div');p6Row27.className='row ciq1127';p6CIQ.insertBefore(p6Row27,p6CIQ.querySelector('.period-nov3-sum'))}
   p6Row27.innerHTML='<span>27/11</span><span>'+(p6CIQ27Jobs[n]||0)+'</span><span>RM'+p6CIQ27[k]+'</span><span>'+(p6CIQ27Paid.includes(n)?'✅':'—')+'</span>';
-  const p6CIQ28=[260,0,0,0,0,0,0,50,0,0,170,0,100,0,0,40,160,950,0,140,0,0,0,0,0,0,0,0,0,50,0,0,40,40,0,0,260,270,0,0,360,40,0,0,0,0,0],p6CIQ28Paid=[],p6CIQ28Jobs={"KUAT":1,"ROTI":3,"MICHAEL":21,"QTX":5,"PARTY GIRLS":11};
+  const p6CIQ28=[260,0,0,0,0,0,0,50,0,0,170,0,100,0,0,40,160,950,0,140,0,0,0,0,0,0,0,0,0,50,0,0,40,40,0,0,260,270,0,0,360,40,0,0,0,0,0],p6CIQ28Paid=[],p6CIQ28Jobs={"KUAT":1,"ROTI":2,"MICHAEL":21,"QTX":5,"PARTY GIRLS":11};
   let p6Row28=p6CIQ.querySelector('.ciq1128');
   if(!p6Row28){p6Row28=document.createElement('div');p6Row28.className='row ciq1128';p6CIQ.insertBefore(p6Row28,p6CIQ.querySelector('.period-nov3-sum'))}
   p6Row28.innerHTML='<span>28/11</span><span>'+(p6CIQ28Jobs[n]||0)+'</span><span>RM'+p6CIQ28[k]+'</span><span>'+(p6CIQ28Paid.includes(n)?'✅':'—')+'</span>';
