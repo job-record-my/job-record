@@ -558,10 +558,12 @@ if(p2PanelCIQ&&p2PanelDS){
   const p6Rows=[...p6CIQ.querySelectorAll('.row:not(.h)')];
   const p6Total=p6Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
   const p6Paid=p6Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
+  // Explicit admin Other deduction for DI in 21/11-30/11/2026; not PAID.
+  const p6OtherDeduction=(n==='DI'?150:0);
   const p6Jobs=p6Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
   let p6Sum=p6CIQ.querySelector('.period-nov3-sum');
   if(!p6Sum){p6Sum=document.createElement('div');p6Sum.className='sum period-nov3-sum';p6CIQ.appendChild(p6Sum)}
-  p6Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p6Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p6Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p6Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p6Total-p6Paid)+'</b></p>';
+  p6Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p6Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p6Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p6Paid+'</b></p>'+(p6OtherDeduction?'<p><span>Other</span><b>-RM'+p6OtherDeduction+'</b></p>':'')+'<p><span>还剩金额</span><b>RM'+(p6Total-p6Paid-p6OtherDeduction)+'</b></p>';
 
 }
 })();
