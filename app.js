@@ -559,7 +559,7 @@ if(p2PanelCIQ&&p2PanelDS){
   const p6Total=p6Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
   const p6Paid=p6Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
   // Explicit admin Other deduction for DI in 21/11-30/11/2026; not PAID.
-  const p6OtherDeduction=(n==='DI'?150:0);
+  const p6OtherDeduction=(n==='DI'?540:0);
   const p6Jobs=p6Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
   let p6Sum=p6CIQ.querySelector('.period-nov3-sum');
   if(!p6Sum){p6Sum=document.createElement('div');p6Sum.className='sum period-nov3-sum';p6CIQ.appendChild(p6Sum)}
