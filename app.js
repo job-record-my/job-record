@@ -589,10 +589,12 @@ if(p2PanelCIQ&&p2PanelDS){
   const p7Rows=[...p7CIQ.querySelectorAll('.row:not(.h)')];
   const p7Total=p7Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
   const p7Paid=p7Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
+  // Admin Others deduction for Party Girls in 1/12-10/12; independent of PAID and daily CIQ values.
+  const p7OthersDeduction=(n==='PARTY GIRLS'?30:0);
   const p7Jobs=p7Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
   let p7Sum=p7CIQ.querySelector('.period-dec1-sum');
   if(!p7Sum){p7Sum=document.createElement('div');p7Sum.className='sum period-dec1-sum';p7CIQ.appendChild(p7Sum)}
-  p7Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p7Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p7Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p7Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p7Total-p7Paid)+'</b></p>';
+  p7Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p7Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p7Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p7Paid+'</b></p>'+(p7OthersDeduction?'<p><span>Others</span><b>-RM'+p7OthersDeduction+'</b></p>':'')+'<p><span>还剩金额</span><b>RM'+(p7Total-p7Paid-p7OthersDeduction)+'</b></p>';
 
 }
 })();
