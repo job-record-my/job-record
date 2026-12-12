@@ -628,6 +628,27 @@ if(p2PanelCIQ&&p2PanelDS){
   if(!p7Sum){p7Sum=document.createElement('div');p7Sum.className='sum period-dec1-sum';p7CIQ.appendChild(p7Sum)}
   p7Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p7Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p7Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p7Paid+'</b></p>'+(p7OthersDeduction?'<p><span>Others</span><b>-RM'+p7OthersDeduction+'</b></p>':'')+'<p><span>还剩金额</span><b>RM'+(p7Total-p7Paid-p7OthersDeduction)+'</b></p>';
 
+
+  // December 11-20 CIQ-only period; previous periods and adjustments remain untouched.
+  const p8CIQ11=[200,300,0,0,0,0,0,50,0,0,170,150,40,0,0,0,0,880,0,120,0,0,0,0,0,0,0,0,0,0,0,0,70,0,0,0,120,0,0,0,420,0,0,0,170,40,0],p8CIQ11Paid=[],p8CIQ11Jobs={"KUAT":1,"ROTI":1,"MICHAEL":18,"QTX":3,"PARTY GIRLS":10};
+  let p8CIQ=p2PanelCIQ.querySelector('.period-dec2-ciq');
+  if(!p8CIQ){
+    p8CIQ=document.createElement('div');
+    p8CIQ.className='period period-dec2-ciq';
+    p8CIQ.innerHTML='<h2>11/12 - 20/12</h2><div class="row h"><span>日期</span><span>工数</span><span>金额</span><span>PAID</span></div>';
+  }
+  if(p2PanelCIQ.firstElementChild!==p8CIQ)p2PanelCIQ.insertBefore(p8CIQ,p2PanelCIQ.firstChild);
+  let p8Row11=p8CIQ.querySelector('.ciq1211');
+  if(!p8Row11){p8Row11=document.createElement('div');p8Row11.className='row ciq1211';p8CIQ.appendChild(p8Row11)}
+  p8Row11.innerHTML='<span>11/12</span><span>'+(p8CIQ11Jobs[n]||0)+'</span><span>RM'+p8CIQ11[k]+'</span><span>'+(p8CIQ11Paid.includes(n)?'✅':'—')+'</span>';
+  const p8Rows=[...p8CIQ.querySelectorAll('.row:not(.h)')];
+  const p8Total=p8Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
+  const p8Paid=p8Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
+  const p8Jobs=p8Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
+  let p8Sum=p8CIQ.querySelector('.period-dec2-sum');
+  if(!p8Sum){p8Sum=document.createElement('div');p8Sum.className='sum period-dec2-sum';p8CIQ.appendChild(p8Sum)}
+  p8Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p8Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p8Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p8Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p8Total-p8Paid)+'</b></p>';
+
 }
 })();
 if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>{})}
