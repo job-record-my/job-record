@@ -1,0 +1,7 @@
+{
+  "versionName": "0.16.3",
+  "versionCode": 21,
+  "apk": "MiGreeting-0.16.3.apk",
+  "sha256": "0218b4b5137dbc8fdc52f76d769ea70fb07be14c82b9c9fe2556c42b1c0d5901",
+  "notes": "应用内检查更新、下载进度、签名验证和本地安装包选择。"
+}
