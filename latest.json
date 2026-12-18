@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.5",
-  "versionCode": 23,
-  "apk": "MiGreeting-0.16.5.apk",
-  "sha256": "5489d9ecf224605e3c788f6f12d89a65bcd07a286d27a2f5d469aaafd1b47c1e",
-  "notes": "补查独立计时，启动约 3 秒后首次检查。刷新后保留到期任务，菜单未打开时重试。新增菜单识别与补查日志。"
+  "versionName": "0.16.6",
+  "versionCode": 24,
+  "apk": "MiGreeting-0.16.6.apk",
+  "sha256": "21f67c08a1eb75fb28e0a9960fa4520184d1a4b1823e03c2c9239270dcc25019",
+  "notes": "接受时遇到好友请求已过期，自动取消并跳过。新增长按删除过期招呼开关，默认关闭。"
 }
