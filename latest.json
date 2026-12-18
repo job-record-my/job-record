@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.8",
-  "versionCode": 26,
-  "apk": "MiGreeting-0.16.8.apk",
-  "sha256": "8cf1e7afd56c4bad7faebac6c92195f2b56aa9d6f844fdfd1a1fe14ae3bbe345",
-  "notes": "改善详细资料页加载和底部发消息按钮识别。同一联系人和窗口核对成功后最多重试一次打开聊天，不重复发送。"
+  "versionName": "0.16.9",
+  "versionCode": 27,
+  "apk": "MiGreeting-0.16.9.apk",
+  "sha256": "e1ea85c38d1d374f3486dc72c4c5aeddc75532ebd4f9bde0edc8bbe8183b001a",
+  "notes": "改进聊天返回路径。等待原资料页加载并核对后继续返回，识别 MiChat 聊天列表后停止按返回，再进入附近的人。"
 }
