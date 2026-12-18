@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.6",
-  "versionCode": 24,
-  "apk": "MiGreeting-0.16.6.apk",
-  "sha256": "21f67c08a1eb75fb28e0a9960fa4520184d1a4b1823e03c2c9239270dcc25019",
-  "notes": "接受时遇到好友请求已过期，自动取消并跳过。新增长按删除过期招呼开关，默认关闭。"
+  "versionName": "0.16.7",
+  "versionCode": 25,
+  "apk": "MiGreeting-0.16.7.apk",
+  "sha256": "9bfd2124558a91525271d6182f6cfc16652788e35babcac64480a00a20b6fc4e",
+  "notes": "对方正在输入导致标题变化时保留当前步骤，重新核对原联系人后继续。改善收到新消息时的菜单和历史记录识别。"
 }
