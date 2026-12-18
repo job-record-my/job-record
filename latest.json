@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.7",
-  "versionCode": 25,
-  "apk": "MiGreeting-0.16.7.apk",
-  "sha256": "9bfd2124558a91525271d6182f6cfc16652788e35babcac64480a00a20b6fc4e",
-  "notes": "对方正在输入导致标题变化时保留当前步骤，重新核对原联系人后继续。改善收到新消息时的菜单和历史记录识别。"
+  "versionName": "0.16.8",
+  "versionCode": 26,
+  "apk": "MiGreeting-0.16.8.apk",
+  "sha256": "8cf1e7afd56c4bad7faebac6c92195f2b56aa9d6f844fdfd1a1fe14ae3bbe345",
+  "notes": "改善详细资料页加载和底部发消息按钮识别。同一联系人和窗口核对成功后最多重试一次打开聊天，不重复发送。"
 }
