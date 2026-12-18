@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.3",
-  "versionCode": 21,
-  "apk": "MiGreeting-0.16.3.apk",
-  "sha256": "0218b4b5137dbc8fdc52f76d769ea70fb07be14c82b9c9fe2556c42b1c0d5901",
-  "notes": "应用内检查更新、下载进度、签名验证和本地安装包选择。"
+  "versionName": "0.16.4",
+  "versionCode": 22,
+  "apk": "MiGreeting-0.16.4.apk",
+  "sha256": "989fda8411d3c9484f1db25c0ceae55f1568fb64162f06617c1dcecd4d4cb04d",
+  "notes": "启动及每五分钟刷新后自动补查附近招呼，逐个接受并跳过能识别的旧消息，完成后回到附近的人。可关闭自动补查。"
 }
