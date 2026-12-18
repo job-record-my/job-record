@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.9",
-  "versionCode": 27,
-  "apk": "MiGreeting-0.16.9.apk",
-  "sha256": "e1ea85c38d1d374f3486dc72c4c5aeddc75532ebd4f9bde0edc8bbe8183b001a",
-  "notes": "改进聊天返回路径。等待原资料页加载并核对后继续返回，识别 MiChat 聊天列表后停止按返回，再进入附近的人。"
+  "versionName": "0.16.8",
+  "versionCode": 28,
+  "apk": "MiGreeting-0.16.8-rollback.apk",
+  "sha256": "e5fcda01bac25135356981aa9a713892bbb479e5ffe95ace7bcf32537fb06464",
+  "notes": "恢复 0.16.8 原版功能，撤下 0.16.9。无需卸载，直接覆盖安装。"
 }
