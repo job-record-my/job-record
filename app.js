@@ -661,6 +661,10 @@ if(p2PanelCIQ&&p2PanelDS){
   let p8Row16=p8CIQ.querySelector('.ciq1216');
   if(!p8Row16){p8Row16=document.createElement('div');p8Row16.className='row ciq1216';p8CIQ.insertBefore(p8Row16,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row16.innerHTML='<span>16/12</span><span>'+(p8CIQ16Jobs[n]||0)+'</span><span>RM'+p8CIQ16[k]+'</span><span>'+(p8CIQ16Paid.includes(n)?'✅':'—')+'</span>';
+  const p8CIQ17=[0,100,0,0,0,0,0,50,0,0,0,0,0,0,40,220,60,460,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,40,0,0,80,0,0,0,40,0,40,0,0,0,0],p8CIQ17Paid=[],p8CIQ17Jobs={"KUAT":1,"ROTI":0,"MICHAEL":9,"QTX":2,"PARTY GIRLS":1};
+  let p8Row17=p8CIQ.querySelector('.ciq1217');
+  if(!p8Row17){p8Row17=document.createElement('div');p8Row17.className='row ciq1217';p8CIQ.insertBefore(p8Row17,p8CIQ.querySelector('.period-dec2-sum'))}
+  p8Row17.innerHTML='<span>17/12</span><span>'+(p8CIQ17Jobs[n]||0)+'</span><span>RM'+p8CIQ17[k]+'</span><span>'+(p8CIQ17Paid.includes(n)?'✅':'—')+'</span>';
   const p8Rows=[...p8CIQ.querySelectorAll('.row:not(.h)')];
   const p8Total=p8Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
   const p8Paid=p8Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
