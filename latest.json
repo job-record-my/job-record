@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.10",
-  "versionCode": 29,
-  "apk": "MiGreeting-0.16.10.apk",
-  "sha256": "699c46d6a5010eb93351b69dabfc1825888f44f2da7ec9990938aa67ad17e43a",
-  "notes": "基于 0.16.8，新增中断后自动继续。短暂中断时保留步骤，核对原聊天后继续。附件入口最多重试两次，已点击发送的内容不重发。"
+  "versionName": "0.16.11",
+  "versionCode": 30,
+  "apk": "MiGreeting-0.16.11.apk",
+  "sha256": "0dd102f4e23783a550a48e130454bec182edb6f81484bccf48a5d9827db02c7d",
+  "notes": "新增发送图片开关。暂停任务后，关闭发送图片，填写自定义文字并保存，即可只发文字。默认保留原设置。"
 }
