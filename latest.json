@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.8",
-  "versionCode": 28,
-  "apk": "MiGreeting-0.16.8-rollback.apk",
-  "sha256": "e5fcda01bac25135356981aa9a713892bbb479e5ffe95ace7bcf32537fb06464",
-  "notes": "恢复 0.16.8 原版功能，撤下 0.16.9。无需卸载，直接覆盖安装。"
+  "versionName": "0.16.10",
+  "versionCode": 29,
+  "apk": "MiGreeting-0.16.10.apk",
+  "sha256": "699c46d6a5010eb93351b69dabfc1825888f44f2da7ec9990938aa67ad17e43a",
+  "notes": "基于 0.16.8，新增中断后自动继续。短暂中断时保留步骤，核对原聊天后继续。附件入口最多重试两次，已点击发送的内容不重发。"
 }
