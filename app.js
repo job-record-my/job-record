@@ -641,7 +641,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p8Row11=p8CIQ.querySelector('.ciq1211');
   if(!p8Row11){p8Row11=document.createElement('div');p8Row11.className='row ciq1211';p8CIQ.appendChild(p8Row11)}
   p8Row11.innerHTML='<span>11/12</span><span>'+(p8CIQ11Jobs[n]||0)+'</span><span>RM'+p8CIQ11[k]+'</span><span>'+(p8CIQ11Paid.includes(n)?'✅':'—')+'</span>';
-  const p8CIQ12=[70,0,0,0,0,0,0,0,160,0,0,0,50,0,0,130,0,530,0,120,0,0,0,0,0,0,0,150,0,0,0,0,0,20,0,0,160,90,0,0,680,0,0,0,0,230,0],p8CIQ12Paid=[],p8CIQ12Jobs={"KUAT":0,"ROTI":1,"MICHAEL":11,"QTX":4,"PARTY GIRLS":18};
+  const p8CIQ12=[70,0,0,0,0,0,0,0,160,0,0,0,50,0,0,130,0,530,0,120,0,0,0,0,0,0,0,150,0,0,0,0,0,20,0,0,160,90,0,0,680,0,0,0,0,230,0],p8CIQ12Paid=["XM"],p8CIQ12Jobs={"KUAT":0,"ROTI":1,"MICHAEL":11,"QTX":4,"PARTY GIRLS":18};
   let p8Row12=p8CIQ.querySelector('.ciq1212');
   if(!p8Row12){p8Row12=document.createElement('div');p8Row12.className='row ciq1212';p8CIQ.insertBefore(p8Row12,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row12.innerHTML='<span>12/12</span><span>'+(p8CIQ12Jobs[n]||0)+'</span><span>RM'+p8CIQ12[k]+'</span><span>'+(p8CIQ12Paid.includes(n)?'✅':'—')+'</span>';
@@ -649,7 +649,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p8Row13=p8CIQ.querySelector('.ciq1213');
   if(!p8Row13){p8Row13=document.createElement('div');p8Row13.className='row ciq1213';p8CIQ.insertBefore(p8Row13,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row13.innerHTML='<span>13/12</span><span>'+(p8CIQ13Jobs[n]||0)+'</span><span>RM'+p8CIQ13[k]+'</span><span>'+(p8CIQ13Paid.includes(n)?'✅':'—')+'</span>';
-  const p8CIQ14=[40,40,50,0,0,0,0,80,40,0,0,0,40,0,0,100,0,440,0,320,0,0,0,0,0,0,0,50,0,50,0,0,0,0,0,0,40,40,0,0,100,0,0,0,0,250,0],p8CIQ14Paid=[],p8CIQ14Jobs={"KUAT":2,"ROTI":1,"MICHAEL":11,"QTX":1,"PARTY GIRLS":2};
+  const p8CIQ14=[40,40,50,0,0,0,0,80,40,0,0,0,40,0,0,100,0,440,0,320,0,0,0,0,0,0,0,50,0,50,0,0,0,0,0,0,40,40,0,0,100,0,0,0,0,250,0],p8CIQ14Paid=["XM"],p8CIQ14Jobs={"KUAT":2,"ROTI":1,"MICHAEL":11,"QTX":1,"PARTY GIRLS":2};
   let p8Row14=p8CIQ.querySelector('.ciq1214');
   if(!p8Row14){p8Row14=document.createElement('div');p8Row14.className='row ciq1214';p8CIQ.insertBefore(p8Row14,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row14.innerHTML='<span>14/12</span><span>'+(p8CIQ14Jobs[n]||0)+'</span><span>RM'+p8CIQ14[k]+'</span><span>'+(p8CIQ14Paid.includes(n)?'✅':'—')+'</span>';
@@ -657,7 +657,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p8Row15=p8CIQ.querySelector('.ciq1215');
   if(!p8Row15){p8Row15=document.createElement('div');p8Row15.className='row ciq1215';p8CIQ.insertBefore(p8Row15,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row15.innerHTML='<span>15/12</span><span>'+(p8CIQ15Jobs[n]||0)+'</span><span>RM'+p8CIQ15[k]+'</span><span>'+(p8CIQ15Paid.includes(n)?'✅':'—')+'</span>';
-  const p8CIQ16=[0,0,50,0,0,0,0,0,90,0,0,0,760,0,0,100,0,80,0,40,0,0,0,0,30,0,0,50,0,150,0,0,100,20,0,0,0,0,440,0,270,0,0,0,60,0,0],p8CIQ16Paid=[],p8CIQ16Jobs={"KUAT":0,"ROTI":12,"MICHAEL":2,"QTX":0,"PARTY GIRLS":7};
+  const p8CIQ16=[0,0,50,0,0,0,0,0,90,0,0,0,760,0,0,100,0,80,0,40,0,0,0,0,30,0,0,50,0,150,0,0,100,20,0,0,0,0,440,0,270,0,0,0,60,0,0],p8CIQ16Paid=["XM"],p8CIQ16Jobs={"KUAT":0,"ROTI":12,"MICHAEL":2,"QTX":0,"PARTY GIRLS":7};
   let p8Row16=p8CIQ.querySelector('.ciq1216');
   if(!p8Row16){p8Row16=document.createElement('div');p8Row16.className='row ciq1216';p8CIQ.insertBefore(p8Row16,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row16.innerHTML='<span>16/12</span><span>'+(p8CIQ16Jobs[n]||0)+'</span><span>RM'+p8CIQ16[k]+'</span><span>'+(p8CIQ16Paid.includes(n)?'✅':'—')+'</span>';
@@ -665,11 +665,11 @@ if(p2PanelCIQ&&p2PanelDS){
   let p8Row17=p8CIQ.querySelector('.ciq1217');
   if(!p8Row17){p8Row17=document.createElement('div');p8Row17.className='row ciq1217';p8CIQ.insertBefore(p8Row17,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row17.innerHTML='<span>17/12</span><span>'+(p8CIQ17Jobs[n]||0)+'</span><span>RM'+p8CIQ17[k]+'</span><span>'+(p8CIQ17Paid.includes(n)?'✅':'—')+'</span>';
-  const p8CIQ18=[0,80,50,0,0,0,0,0,0,0,390,0,0,60,0,210,0,200,0,280,0,0,0,0,0,0,0,60,0,0,0,0,40,0,0,0,240,460,0,0,60,0,0,0,0,110,0],p8CIQ18Paid=[],p8CIQ18Jobs={"KUAT":0,"ROTI":0,"MICHAEL":5,"QTX":6,"PARTY GIRLS":2};
+  const p8CIQ18=[0,80,50,0,0,0,0,0,0,0,390,0,0,60,0,210,0,200,0,280,0,0,0,0,0,0,0,60,0,0,0,0,40,0,0,0,240,460,0,0,60,0,0,0,0,110,0],p8CIQ18Paid=["XM"],p8CIQ18Jobs={"KUAT":0,"ROTI":0,"MICHAEL":5,"QTX":6,"PARTY GIRLS":2};
   let p8Row18=p8CIQ.querySelector('.ciq1218');
   if(!p8Row18){p8Row18=document.createElement('div');p8Row18.className='row ciq1218';p8CIQ.insertBefore(p8Row18,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row18.innerHTML='<span>18/12</span><span>'+(p8CIQ18Jobs[n]||0)+'</span><span>RM'+p8CIQ18[k]+'</span><span>'+(p8CIQ18Paid.includes(n)?'✅':'—')+'</span>';
-  const p8CIQ19=[0,0,0,0,0,0,0,50,0,50,310,0,40,0,40,60,0,280,0,220,0,0,0,0,30,0,0,440,0,0,0,0,0,0,0,0,200,470,60,0,370,0,0,0,0,40,0],p8CIQ19Paid=["KIKI"],p8CIQ19Jobs={"KUAT":1,"ROTI":1,"MICHAEL":7,"QTX":5,"PARTY GIRLS":9};
+  const p8CIQ19=[0,0,0,0,0,0,0,50,0,50,310,0,40,0,40,60,0,280,0,220,0,0,0,0,30,0,0,440,0,0,0,0,0,0,0,0,200,470,60,0,370,0,0,0,0,40,0],p8CIQ19Paid=["KIKI","XM"],p8CIQ19Jobs={"KUAT":1,"ROTI":1,"MICHAEL":7,"QTX":5,"PARTY GIRLS":9};
   let p8Row19=p8CIQ.querySelector('.ciq1219');
   if(!p8Row19){p8Row19=document.createElement('div');p8Row19.className='row ciq1219';p8CIQ.insertBefore(p8Row19,p8CIQ.querySelector('.period-dec2-sum'))}
   p8Row19.innerHTML='<span>19/12</span><span>'+(p8CIQ19Jobs[n]||0)+'</span><span>RM'+p8CIQ19[k]+'</span><span>'+(p8CIQ19Paid.includes(n)?'✅':'—')+'</span>';
