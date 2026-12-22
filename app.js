@@ -685,6 +685,27 @@ if(p2PanelCIQ&&p2PanelDS){
   if(!p8Sum){p8Sum=document.createElement('div');p8Sum.className='sum period-dec2-sum';p8CIQ.appendChild(p8Sum)}
   p8Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p8Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p8Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p8Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p8Total-p8Paid)+'</b></p>';
 
+
+  // December 21-31 CIQ-only period, preserving all previous period history.
+  const p9CIQ21=[40,0,0,0,0,0,0,50,0,0,0,0,50,0,160,200,0,280,0,80,0,0,0,0,30,0,0,0,0,170,0,0,170,30,0,0,0,0,0,0,490,0,0,0,0,0,0],p9CIQ21Paid=[],p9CIQ21Jobs={"KUAT":1,"ROTI":1,"MICHAEL":7,"QTX":0,"PARTY GIRLS":12};
+  let p9CIQ=p2PanelCIQ.querySelector('.period-dec3-ciq');
+  if(!p9CIQ){
+    p9CIQ=document.createElement('div');
+    p9CIQ.className='period period-dec3-ciq';
+    p9CIQ.innerHTML='<h2>21/12 - 31/12</h2><div class="row h"><span>日期</span><span>工数</span><span>金额</span><span>PAID</span></div>';
+  }
+  if(p2PanelCIQ.firstElementChild!==p9CIQ)p2PanelCIQ.insertBefore(p9CIQ,p2PanelCIQ.firstChild);
+  let p9Row21=p9CIQ.querySelector('.ciq1221');
+  if(!p9Row21){p9Row21=document.createElement('div');p9Row21.className='row ciq1221';p9CIQ.appendChild(p9Row21)}
+  p9Row21.innerHTML='<span>21/12</span><span>'+(p9CIQ21Jobs[n]||0)+'</span><span>RM'+p9CIQ21[k]+'</span><span>'+(p9CIQ21Paid.includes(n)?'✅':'—')+'</span>';
+  const p9Rows=[...p9CIQ.querySelectorAll('.row:not(.h)')];
+  const p9Total=p9Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
+  const p9Paid=p9Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
+  const p9Jobs=p9Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
+  let p9Sum=p9CIQ.querySelector('.period-dec3-sum');
+  if(!p9Sum){p9Sum=document.createElement('div');p9Sum.className='sum period-dec3-sum';p9CIQ.appendChild(p9Sum)}
+  p9Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p9Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p9Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p9Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p9Total-p9Paid)+'</b></p>';
+
 }
 })();
 if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>{})}
