@@ -687,7 +687,7 @@ if(p2PanelCIQ&&p2PanelDS){
 
 
   // December 21-31 CIQ-only period, preserving all previous period history.
-  const p9CIQ21=[40,0,0,0,0,0,0,50,0,0,0,0,50,0,160,200,0,280,0,80,0,0,0,0,30,0,0,0,0,170,0,0,170,30,0,0,0,0,0,0,490,0,0,0,0,0,0],p9CIQ21Paid=[],p9CIQ21Jobs={"KUAT":1,"ROTI":1,"MICHAEL":7,"QTX":0,"PARTY GIRLS":12};
+  const p9CIQ21=[40,0,0,0,0,0,0,50,0,0,0,0,50,0,350,200,0,280,0,80,0,0,0,0,30,0,0,0,0,170,0,0,170,30,0,0,0,0,0,0,490,0,0,0,0,0,0],p9CIQ21Paid=[],p9CIQ21Jobs={"KUAT":1,"ROTI":1,"MICHAEL":7,"QTX":0,"PARTY GIRLS":12};
   let p9CIQ=p2PanelCIQ.querySelector('.period-dec3-ciq');
   if(!p9CIQ){
     p9CIQ=document.createElement('div');
