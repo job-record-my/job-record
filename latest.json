@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.11",
-  "versionCode": 30,
-  "apk": "MiGreeting-0.16.11.apk",
-  "sha256": "0dd102f4e23783a550a48e130454bec182edb6f81484bccf48a5d9827db02c7d",
-  "notes": "新增发送图片开关。暂停任务后，关闭发送图片，填写自定义文字并保存，即可只发文字。默认保留原设置。"
+  "versionName": "0.16.12",
+  "versionCode": 31,
+  "apk": "MiGreeting-0.16.12.apk",
+  "sha256": "e17b322e702470cde679d0e508ada9eb86ea8025ea7519874c255580808b4a49",
+  "notes": "处理联系人时，识别到发送失败或连续 8 秒没有进展就跳过，返回附近的人继续等待。已点击发送的内容不重发。"
 }
