@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.12",
-  "versionCode": 31,
-  "apk": "MiGreeting-0.16.12.apk",
-  "sha256": "e17b322e702470cde679d0e508ada9eb86ea8025ea7519874c255580808b4a49",
-  "notes": "处理联系人时，识别到发送失败或连续 8 秒没有进展就跳过，返回附近的人继续等待。已点击发送的内容不重发。"
+  "versionName": "0.16.13",
+  "versionCode": 32,
+  "apk": "MiGreeting-0.16.13.apk",
+  "sha256": "0386d7b5ccf7f78c71692d4c3ae500e04c4a1dbf2a8fc18f7ff2373063697986",
+  "notes": "对方好友数量已达上限时自动点 OK，按过期请求流程跳过并继续下一条。原有长按删除开关也适用于此提示。"
 }
