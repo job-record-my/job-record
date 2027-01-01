@@ -730,7 +730,7 @@ if(p2PanelCIQ&&p2PanelDS){
   let p9Row29=p9CIQ.querySelector('.ciq1229');
   if(!p9Row29){p9Row29=document.createElement('div');p9Row29.className='row ciq1229';p9CIQ.insertBefore(p9Row29,p9CIQ.querySelector('.period-dec3-sum'))}
   p9Row29.innerHTML='<span>29/12</span><span>'+(p9CIQ29Jobs[n]||0)+'</span><span>RM'+p9CIQ29[k]+'</span><span>'+(p9CIQ29Paid.includes(n)?'✅':'—')+'</span>';
-  const p9CIQ30=[0,0,0,0,0,0,0,150,80,0,0,50,90,60,0,50,0,160,0,0,0,0,0,0,0,0,0,0,0,50,0,0,0,30,0,0,160,0,70,0,390,0,0,0,0,40,0],p9CIQ30Paid=[],p9CIQ30Jobs={"KUAT":3,"ROTI":2,"MICHAEL":4,"QTX":4,"PARTY GIRLS":12};
+  const p9CIQ30=[0,0,0,0,0,0,0,150,80,0,0,0,90,60,0,50,0,160,0,0,0,0,0,0,0,0,0,0,0,50,0,0,0,30,0,0,160,0,70,0,390,0,0,0,0,40,0],p9CIQ30Paid=[],p9CIQ30Jobs={"KUAT":3,"ROTI":2,"MICHAEL":4,"QTX":4,"PARTY GIRLS":12};
   let p9Row30=p9CIQ.querySelector('.ciq1230');
   if(!p9Row30){p9Row30=document.createElement('div');p9Row30.className='row ciq1230';p9CIQ.insertBefore(p9Row30,p9CIQ.querySelector('.period-dec3-sum'))}
   p9Row30.innerHTML='<span>30/12</span><span>'+(p9CIQ30Jobs[n]||0)+'</span><span>RM'+p9CIQ30[k]+'</span><span>'+(p9CIQ30Paid.includes(n)?'✅':'—')+'</span>';
