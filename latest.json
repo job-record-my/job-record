@@ -1,7 +1,7 @@
 {
-  "versionName": "0.16.13",
-  "versionCode": 32,
-  "apk": "MiGreeting-0.16.13.apk",
-  "sha256": "0386d7b5ccf7f78c71692d4c3ae500e04c4a1dbf2a8fc18f7ff2373063697986",
-  "notes": "对方好友数量已达上限时自动点 OK，按过期请求流程跳过并继续下一条。原有长按删除开关也适用于此提示。"
+  "versionName": "0.16.14",
+  "versionCode": 33,
+  "apk": "MiGreeting-0.16.14.apk",
+  "sha256": "eda8fe9121dfa4acd99d1cb22d21e5f2cb72d258b2a8784bba0960f26e35f96a",
+  "notes": "相册返回后窗口 ID 改变时，重新核对原聊天和图片或草稿，只继续文字步骤，不重发照片。8 秒无法确认则跳过并返回附近的人。"
 }
