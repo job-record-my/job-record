@@ -746,6 +746,27 @@ if(p2PanelCIQ&&p2PanelDS){
   if(!p9Sum){p9Sum=document.createElement('div');p9Sum.className='sum period-dec3-sum';p9CIQ.appendChild(p9Sum)}
   p9Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p9Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p9Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p9Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p9Total-p9Paid)+'</b></p>';
 
+
+  // January 1-10 2027 CIQ-only period; all earlier periods remain unchanged.
+  const p10CIQ1=[0,160,0,0,0,0,0,50,0,0,200,0,50,0,0,100,0,490,0,80,0,0,0,0,30,0,0,0,0,50,0,0,160,230,0,0,40,160,80,0,90,0,0,0,0,20,0],p10CIQ1Paid=[],p10CIQ1Jobs={"KUAT":1,"ROTI":1,"MICHAEL":11,"QTX":1,"PARTY GIRLS":3};
+  let p10CIQ=p2PanelCIQ.querySelector('.period-jan1-2027-ciq');
+  if(!p10CIQ){
+    p10CIQ=document.createElement('div');
+    p10CIQ.className='period period-jan1-2027-ciq';
+    p10CIQ.innerHTML='<h2>1/1 - 10/1</h2><div class="row h"><span>日期</span><span>工数</span><span>金额</span><span>PAID</span></div>';
+  }
+  if(p2PanelCIQ.firstElementChild!==p10CIQ)p2PanelCIQ.insertBefore(p10CIQ,p2PanelCIQ.firstChild);
+  let p10Row1=p10CIQ.querySelector('.ciq0101-2027');
+  if(!p10Row1){p10Row1=document.createElement('div');p10Row1.className='row ciq0101-2027';p10CIQ.appendChild(p10Row1)}
+  p10Row1.innerHTML='<span>1/1</span><span>'+(p10CIQ1Jobs[n]||0)+'</span><span>RM'+p10CIQ1[k]+'</span><span>'+(p10CIQ1Paid.includes(n)?'✅':'—')+'</span>';
+  const p10Rows=[...p10CIQ.querySelectorAll('.row:not(.h)')];
+  const p10Total=p10Rows.reduce((sum,row)=>sum+p2Num(row.children[2]?.textContent),0);
+  const p10Paid=p10Rows.reduce((sum,row)=>sum+((row.children[3]?.textContent||'').includes('✅')?p2Num(row.children[2]?.textContent):0),0);
+  const p10Jobs=p10Rows.reduce((sum,row)=>sum+p2Num(row.children[1]?.textContent),0);
+  let p10Sum=p10CIQ.querySelector('.period-jan1-2027-sum');
+  if(!p10Sum){p10Sum=document.createElement('div');p10Sum.className='sum period-jan1-2027-sum';p10CIQ.appendChild(p10Sum)}
+  p10Sum.innerHTML='<p><span>CIQ 金额</span><b>RM'+p10Total+'</b></p>'+(stage?'<p><span>CIQ 工数</span><b>'+p10Jobs+' JOB</b></p>':'')+'<p><span>已 PAID</span><b>RM'+p10Paid+'</b></p><p><span>还剩金额</span><b>RM'+(p10Total-p10Paid)+'</b></p>';
+
 }
 })();
 if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>{})}
